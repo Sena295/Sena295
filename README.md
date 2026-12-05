@@ -4,8 +4,9 @@
 
 I turn manual, error-prone reporting work into automated data pipelines and dashboards, and I build AI-powered tools on the side.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sena25)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://sena295.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sena25)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat&logo=githubpages&logoColor=white)](https://sena295.github.io)
+[![E-mail](https://img.shields.io/badge/E--mail-0A66C2?style=flat&logo=gmail&logoColor=white)](mailto:SEU_EMAIL_AQUI)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&vCenter=true&width=520&lines=Software+%26+Automation+Developer;Data+Automation+%7C+AI+%7C+Cloud" alt="Typing SVG" />
 
