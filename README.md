@@ -50,7 +50,19 @@ Outside of code I tinker with servers and cloud (Proxmox, Ubuntu, Vercel, Supaba
   </tr>
   <tr>
     <td align="center" width="110"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="44" height="44" alt="Power BI"/><br/><sub><b>Power BI</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/databricks/FF3621" width="44" height="44" alt="Azure Databricks"/><br/><sub><b>Azure Databricks</b></sub></td>
+  </tr>
+</table>
+
+**Microsoft Office**
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://img.icons8.com/color/96/ms-word.png" width="44" height="44" alt="Word"/><br/><sub><b>Word</b></sub></td>
     <td align="center" width="110"><img src="https://img.icons8.com/color/96/ms-excel.png" width="44" height="44" alt="Excel"/><br/><sub><b>Excel</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-powerpoint-2019.png" width="44" height="44" alt="PowerPoint"/><br/><sub><b>PowerPoint</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-outlook-2019.png" width="44" height="44" alt="Outlook"/><br/><sub><b>Outlook</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-access-2019.png" width="44" height="44" alt="Access"/><br/><sub><b>Access</b></sub></td>
   </tr>
 </table>
 
@@ -60,12 +72,13 @@ Outside of code I tinker with servers and cloud (Proxmox, Ubuntu, Vercel, Supaba
   <tr>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/claude/D97757" width="44" height="44" alt="Claude"/><br/><sub><b>Claude</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" width="44" height="44" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg" width="44" height="44" alt="Antigravity"/><br/><sub><b>Antigravity</b></sub></td>
     <td align="center" width="110"><img src="https://img.icons8.com/fluency/96/chatgpt.png" width="44" height="44" alt="ChatGPT"/><br/><sub><b>ChatGPT</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="44" height="44" alt="Gemini"/><br/><sub><b>Gemini</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/x/8B949E" width="44" height="44" alt="Grok"/><br/><sub><b>Grok</b></sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/moonshotai/1783FF" width="44" height="44" alt="Kimi"/><br/><sub><b>Kimi</b></sub></td>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/kimi-color.svg" width="44" height="44" alt="Kimi"/><br/><sub><b>Kimi</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/opencode/8B949E" width="44" height="44" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/openrouter/6467F2" width="44" height="44" alt="OpenRouter"/><br/><sub><b>OpenRouter</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/nvidia/76B900" width="44" height="44" alt="NVIDIA"/><br/><sub><b>NVIDIA</b></sub></td>
@@ -89,7 +102,17 @@ Outside of code I tinker with servers and cloud (Proxmox, Ubuntu, Vercel, Supaba
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="44" height="44" alt="C"/><br/><sub><b>C</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt="PHP"/><br/><sub><b>PHP</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" width="44" height="44" alt="Godot"/><br/><sub><b>Godot</b></sub></td>
+  </tr>
+</table>
+
+**IDEs**
+
+<table>
+  <tr>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" width="44" height="44" alt="Eclipse"/><br/><sub><b>Eclipse</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="44" height="44" alt="IntelliJ IDEA"/><br/><sub><b>IntelliJ IDEA</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="44" height="44" alt="PyCharm"/><br/><sub><b>PyCharm</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
   </tr>
 </table>
 
@@ -106,11 +129,10 @@ Outside of code I tinker with servers and cloud (Proxmox, Ubuntu, Vercel, Supaba
   </tr>
   <tr>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/proxmox/E57000" width="44" height="44" alt="Proxmox"/><br/><sub><b>Proxmox</b></sub></td>
-    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-plain.svg" width="44" height="44" alt="Ubuntu"/><br/><sub><b>Ubuntu</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="44" height="44" alt="Ubuntu"/><br/><sub><b>Ubuntu</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
     <td align="center" width="110"><img src="https://img.icons8.com/fluency/96/github.png" width="44" height="44" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
-    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
   </tr>
 </table>
 
