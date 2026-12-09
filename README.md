@@ -1,29 +1,23 @@
-<div align="center">
-
-# Carlos Sena
+<h1>Carlos Sena</h1>
 
 **Software & Automation Developer** · São Paulo, Brazil
 
-<sub>Data automation &nbsp;·&nbsp; AI &nbsp;·&nbsp; Cloud</sub>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=E11D2E&center=true&vCenter=true&width=520&lines=Software+%26+Automation+Developer;Data+Automation+%7C+AI+%7C+Cloud" alt="Typing SVG" />
+Data Automation | AI | Cloud
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/sena25)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D0D0D?style=flat&logo=githubpages&logoColor=white)](https://sena295.github.io)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat&logo=githubpages&logoColor=white)](https://sena295.github.io)
 
 ---
 
-## About
+### About
 
-- Data & automation at **GOL Linhas Aéreas** (Commercial Performance): daily sales tracking, KPI pipelines and Power BI dashboards for domestic and international markets.
-- Rebuilt a reporting process from **4–6 hours** of manual work to about **15 minutes**, processing **900k+ rows** and **130+ columns** per run with Python and pandas.
-- Studying **Systems Analysis & Development** at UNIP, and building AI agents and tools with **Claude Code**.
+Developer from São Paulo, Brazil, studying **Systems Analysis & Development** at UNIP. I like turning repetitive, manual work into automation, and I spend a lot of my time building with AI tools like **Claude Code**: testing ideas, shipping small projects and learning by doing.
+
+Outside of code I tinker with servers and cloud (Proxmox, Ubuntu, Vercel, Supabase) and sharpen the fundamentals on LeetCode and freeCodeCamp.
 
 ---
 
-## Building with AI
+### Building with AI
 
 | Project | What it does | AI in it |
 |---|---|---|
@@ -31,88 +25,109 @@
 
 ---
 
-## Shipped
+### Shipped
 
-- [**ddos-defense**](https://github.com/Sena295/ddos-defense) — Godot 4 strategy game: build a defense architecture (CDN, WAF, CAPTCHA, rate limiting, load balancer) against bot traffic. [Live](https://sena295.github.io/ddos-defense/)
 - [**devlab-toolkit**](https://github.com/Sena295/devlab-toolkit) — study projects: REST API with JWT, TinyLang interpreter, graph algorithms in Java, TypeScript schema validator, key-value store and real-time chat, with tests and CI.
+- [**ddos-defense**](https://github.com/Sena295/ddos-defense) — Godot 4 strategy game: build a defense architecture (CDN, WAF, CAPTCHA, rate limiting, load balancer) against bot traffic. [Live](https://sena295.github.io/ddos-defense/)
+- [**manual-de-envios**](https://github.com/Sena295/manual-de-envios) — dashboard to track weekly sales files: validation, treatment and approval, with fictitious data. [Demo](https://sena295.github.io/manual-de-envios/)
+- [**painel-de-mesa**](https://github.com/Sena295/painel-de-mesa) — iPhone desk panel with clock, timer, alarms, stream deck, touchpad and keyboard to control the PC.
+- [**flow-money**](https://github.com/Sena295/flow-money) — personal finance tracker with an AI assistant, Telegram bot and dashboard.
 
 ---
 
-## Tech Stack
+### Tech Stack
 
-<h4 align="center">Data &amp; Automation</h4>
+**Data & Automation**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIzIDEuNUgxMXYzaC0uNVYzSDJ2MThoOC41VjIwSDExdjEuNUgyM3ptLTEuNSAxOUgxMi41di0xaDl6TTEyLjUgMThoOXYtM2gtOXptMC00LjVoOXYtM2gtOXptMC00LjVoOVY1aC05ek04IDE2bC0yLjUtNEw4IDhINi4yTDQuOCAxMC4zIDMuNCA4SDEuNmwyLjQgNC0yLjQgNGgxLjhsMS40LTIuMyAxLjQgMi4zeiIvPjwvc3ZnPg==&logoColor=white" alt="Excel"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" height="44" alt="pandas"/><br/><sub><b>pandas</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy"/><br/><sub><b>NumPy</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="44" height="44" alt="Jupyter"/><br/><sub><b>Jupyter</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="SQL"/><br/><sub><b>SQL</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" width="44" height="44" alt="DuckDB"/><br/><sub><b>DuckDB</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="44" height="44" alt="Power BI"/><br/><sub><b>Power BI</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/color/96/ms-excel.png" width="44" height="44" alt="Excel"/><br/><sub><b>Excel</b></sub></td>
+  </tr>
+</table>
 
-<h4 align="center">AI</h4>
+**AI**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok"/>
-  <img src="https://img.shields.io/badge/Kimi-1783FF?style=for-the-badge" alt="Kimi"/>
-  <img src="https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge" alt="OpenCode"/>
-  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter"/>
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA"/>
-  <img src="https://img.shields.io/badge/Higgsfield-E11D2E?style=for-the-badge" alt="Higgsfield"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/claude/D97757" width="44" height="44" alt="Claude"/><br/><sub><b>Claude</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" width="44" height="44" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/fluency/96/chatgpt.png" width="44" height="44" alt="ChatGPT"/><br/><sub><b>ChatGPT</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="44" height="44" alt="Gemini"/><br/><sub><b>Gemini</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/x/8B949E" width="44" height="44" alt="Grok"/><br/><sub><b>Grok</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/moonshotai/1783FF" width="44" height="44" alt="Kimi"/><br/><sub><b>Kimi</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/opencode/8B949E" width="44" height="44" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/openrouter/6467F2" width="44" height="44" alt="OpenRouter"/><br/><sub><b>OpenRouter</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/nvidia/76B900" width="44" height="44" alt="NVIDIA"/><br/><sub><b>NVIDIA</b></sub></td>
+    <td align="center" width="110"><img src="assets/icons/higgsfield.svg" width="44" height="44" alt="Higgsfield"/><br/><sub><b>Higgsfield</b></sub></td>
+  </tr>
+</table>
 
-<h4 align="center">Languages &amp; Web</h4>
+**Languages & Web**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot"/>
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="44" height="44" alt="Java"/><br/><sub><b>Java</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React"/><br/><sub><b>React</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="44" height="44" alt="C"/><br/><sub><b>C</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" height="44" alt="PHP"/><br/><sub><b>PHP</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" width="44" height="44" alt="Godot"/><br/><sub><b>Godot</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" width="44" height="44" alt="Eclipse"/><br/><sub><b>Eclipse</b></sub></td>
+  </tr>
+</table>
 
-<h4 align="center">Cloud &amp; DevOps</h4>
+**Cloud & DevOps**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="44" height="44" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="44" height="44" alt="Azure"/><br/><sub><b>Azure</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/vercel/8B949E" width="44" height="44" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="44" height="44" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="44" height="44" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="44" height="44" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/proxmox/E57000" width="44" height="44" alt="Proxmox"/><br/><sub><b>Proxmox</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-plain.svg" width="44" height="44" alt="Ubuntu"/><br/><sub><b>Ubuntu</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="110"><img src="https://img.icons8.com/fluency/96/github.png" width="44" height="44" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
-<h4 align="center">Practice</h4>
+**Practice**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="freeCodeCamp"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg" width="44" height="44" alt="LeetCode"/><br/><sub><b>LeetCode</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/freecodecamp/0A7A3E" width="44" height="44" alt="freeCodeCamp"/><br/><sub><b>freeCodeCamp</b></sub></td>
+  </tr>
+</table>
 
 ---
 
-## GitHub Stats
+### GitHub Statistics
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Sena295"><img src="assets/stats.svg" alt="GitHub stats" height="165"/></a>
-  <a href="https://github.com/Sena295"><img src="assets/languages.svg" alt="Top languages" height="165"/></a>
+  <a href="https://github.com/Sena295?tab=repositories"><img src="assets/languages.svg" alt="Top languages" height="165"/></a>
 </p>
