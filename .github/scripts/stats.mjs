@@ -56,14 +56,14 @@ const lines = rows.map(([icon, label, value], i) => {
 // Círculo do rank (rank_icon=github): anel + logo do GitHub no centro
 const R = 40, C = 2 * Math.PI * R;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t">
-<title id="t">${name}'s GitHub Stats</title>
+<title id="t">GitHub Stats</title>
 <style>
   .header { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: ${THEME.title}; }
   .stat { font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", sans-serif; fill: ${THEME.text}; }
   .bold { font-weight: 700; }
 </style>
 <rect x="0.5" y="0.5" width="${W - 2}" height="${H - 1}" rx="4.5" fill="${THEME.bg}" stroke="${THEME.border}"/>
-<text x="25" y="35" class="header">${name}'s GitHub Stats</text>
+<text x="25" y="35" class="header">GitHub Stats</text>
 ${lines}
 <g transform="translate(400,${H / 2 + 5})">
   <circle r="${R}" fill="none" stroke="${THEME.title}" stroke-width="6" opacity="0.2"/>
